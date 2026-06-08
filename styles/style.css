@@ -251,3 +251,129 @@ span {
 .column {
     margin-left: 156px;
 }
+
+
+
+
+
+
+
+
+
+@media screen and (max-width: 1024px) {
+    .ptext, .title {
+        margin-left: 80px;
+    }
+    .davaleba {
+        padding: 0 80px;
+    }
+    footer {
+        width: 100%; 
+        padding: 60px 80px;
+        flex-wrap: wrap;
+        height: auto;
+    }
+    .column {
+        margin-left: 80px;
+    }
+}
+
+
+@media screen and (max-width: 768px) {
+    .ptext, .title {
+        margin-left: 40px;
+    }
+    .title {
+        width: 100%;
+        font-size: 40px;
+        height: auto;
+    }
+    .davaleba {
+        padding: 0 40px;
+        flex-direction: column;
+    }
+    #parent, #cont-2 {
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+    .pics {
+        width: 100%;
+        max-width: 330px;
+        height: auto;
+        aspect-ratio: 33/31;
+    }
+    footer {
+        padding: 40px;
+        flex-direction: column;
+        gap: 40px;
+    }
+    .column {
+        margin-left: 0;
+    }
+}
+
+
+
+@media screen and (max-width: 480px) {
+    .ptext, .title {
+        margin-left: 20px;
+        margin-top: 20px;
+    }
+
+    .title {
+        font-size: 32px;
+    }
+
+    .davaleba {
+        padding: 0 20px;
+        margin-top: 50px;
+    }
+
+    #parent, #cont-2 {
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+    }
+
+  
+    .ball {
+       
+        margin-bottom: 70px; 
+    }
+
+    .contact {
+        position: relative;
+        top: 50px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 100vw; 
+        text-align: center;
+    }
+
+    .contact2 {
+        position: relative;
+        top: 50px;
+        right: auto; 
+        left: 50%;
+        transform: translateX(-50%);
+        width: 100vw;
+        text-align: center;
+    }
+  
+
+    footer {
+        padding: 40px 20px;
+        align-items: center;
+        text-align: center;
+    }
+
+    #text {
+        width: 100%;
+        height: auto;
+    }
+
+    span {
+        justify-content: center;
+        width: 100%;
+    }
+}
